@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "3071933608",
+    "project_id": "ichi-quiz",
+    "storage_bucket": "ichi-quiz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3071933608:android:757838b7de0bf63292969d",
+        "android_client_info": {
+          "package_name": "com.example.ichi_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFUrf1rMY1tXKiNjjaAgvmXp0qPO6iAhU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
